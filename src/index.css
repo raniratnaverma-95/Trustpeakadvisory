@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-slate-700 antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply text-brand-900;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-600 ring-offset-2;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-800;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-brand-800 transition hover:bg-brand-50;
+  }
+  .btn-outline-white {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10;
+  }
+  .link-underline-hover {
+    @apply decoration-violet-500 underline-offset-4 transition hover:underline;
+  }
+  .btn-outline-white {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10;
+  }
+  .card {
+    @apply rounded-xl border border-slate-200 bg-white transition;
+  }
+  .card-hover {
+    @apply hover:shadow-lg hover:shadow-slate-200/70 hover:-translate-y-0.5;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-widest text-brand-600;
+  }
+}
+
+.prose-guide {
+  @apply text-base leading-relaxed text-slate-700;
+}
+.prose-guide h2 {
+  @apply mt-8 mb-3 text-2xl font-bold text-brand-900;
+}
+.prose-guide h3 {
+  @apply mt-6 mb-2 text-xl font-semibold text-brand-900;
+}
+.prose-guide p {
+  @apply my-4;
+}
+.prose-guide ul {
+  @apply my-4 list-disc space-y-2 pl-6;
+}
+.prose-guide ol {
+  @apply my-4 list-decimal space-y-2 pl-6;
+}
+.prose-guide a {
+  @apply text-brand-800 underline decoration-violet-500 underline-offset-4;
+}
+.prose-guide strong {
+  @apply font-semibold text-brand-900;
+}
+.prose-guide blockquote {
+  @apply my-4 border-l-4 border-brand-200 bg-brand-50 px-4 py-2 text-brand-800;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
