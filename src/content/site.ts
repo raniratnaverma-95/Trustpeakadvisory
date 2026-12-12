@@ -6,7 +6,7 @@ export const site = {
     { display: '+91 98450 26720', tel: '+919845026720', whatsapp: '919845026720' },
     { display: '+91 96112 81336', tel: '+919611281336', whatsapp: '919611281336' },
   ],
-  email: 'info@trustpeakadvisory.com',
+  email: 'marketing@trustpeakadvisory.com',
   address: {
     line1: 'GF-06, Winds Of Change',
     line2: 'Judicial Layout, Thalaghattapura',
