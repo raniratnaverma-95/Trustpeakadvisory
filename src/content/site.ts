@@ -4,7 +4,7 @@ export const site = {
   domain: 'https://www.trustpeakadvisory.com',
   phones: [
     { display: '+91 98450 26720', tel: '+919845026720', whatsapp: '919845026720' },
-    { display: '+91 96112 81336', tel: '+919019376574', whatsapp: '919019376574' },
+    { display: '+91 9019376574', tel: '+919019376574', whatsapp: '919019376574' },
   ],
   email: 'marketing@trustpeakadvisory.com',
   address: {
